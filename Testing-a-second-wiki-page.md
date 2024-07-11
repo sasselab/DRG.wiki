@@ -1,0 +1,1 @@
+This page tests adding a new page to the wiki
